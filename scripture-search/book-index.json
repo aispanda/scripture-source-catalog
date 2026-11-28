@@ -59716,6 +59716,17 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "uncertain_keep_both_on_existing_hold",
+        "relationship": "same_named_edition_overlapping_transcriptions",
+        "related_catalogue_ids": [
+          "muktabodha-m00332"
+        ],
+        "reason": "Both headers identify the 1959 Krishnamacharya Lakṣmītantra, and both contain commentary and begin with chapter 1 and end at chapter 57. A local five-word shingle comparison found approximately 50% and 53% overlap, which requires further investigation.",
+        "limitations": "Beginning and end do not establish complete chapter coverage or commentary equivalence. Transcription and formatting differences can affect overlap; do not infer duplicate status from the overlap score alone.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00206",
+        "model_context": "Gemini recommends retaining the existing hold until chapter coverage and commentary differences are compared. https://gemini.google.com/app/2baa5613e260571d"
       }
     },
     {
@@ -65273,6 +65284,17 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "uncertain_keep_both_on_existing_hold",
+        "relationship": "same_named_edition_overlapping_transcriptions",
+        "related_catalogue_ids": [
+          "muktabodha-m00206"
+        ],
+        "reason": "Both headers identify the 1959 Krishnamacharya Lakṣmītantra, and both contain commentary and begin with chapter 1 and end at chapter 57. A local five-word shingle comparison found approximately 50% and 53% overlap, which requires further investigation.",
+        "limitations": "Beginning and end do not establish complete chapter coverage or commentary equivalence. Transcription and formatting differences can affect overlap; do not infer duplicate status from the overlap score alone.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00332",
+        "model_context": "Gemini recommends retaining the existing hold until chapter coverage and commentary differences are compared. https://gemini.google.com/app/2baa5613e260571d"
       }
     },
     {
