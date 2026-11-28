@@ -45602,6 +45602,15 @@
         "url": "https://github.com/aispanda/scripture-source-catalog/blob/c5898ec7709af0153facacee44b2609933ee90fa/corpus/gretil/gretil-a7767431bb5281242ea7.md",
         "markdown_sha256": "98c8b1715cc56af7719a167017ba8aeaf1c29b78c6ea8ee38ccdff27b23e61d9",
         "status": "recorded_for_commit"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "numbered_parts",
+        "related_catalogue_ids": [
+          "gretil-d974f6010b121b46b418"
+        ],
+        "reason": "Headers name songs part I and part II of Namakkal Kavinar; part II states songs 98–180.",
+        "limitations": "The precise extent of part I and any overlap remain to be checked; original source terms apply."
       }
     },
     {
@@ -45650,6 +45659,15 @@
         "url": "https://github.com/aispanda/scripture-source-catalog/blob/c5898ec7709af0153facacee44b2609933ee90fa/corpus/gretil/gretil-d974f6010b121b46b418.md",
         "markdown_sha256": "cb7c70e0952b80f852c55cf0d5c7077d78b5e3c70b3b4cdcae01ff61be813ec6",
         "status": "recorded_for_commit"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "numbered_parts",
+        "related_catalogue_ids": [
+          "gretil-a7767431bb5281242ea7"
+        ],
+        "reason": "Headers name songs part I and part II of Namakkal Kavinar; part II states songs 98–180.",
+        "limitations": "The precise extent of part I and any overlap remain to be checked; original source terms apply."
       }
     },
     {
@@ -75542,6 +75560,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "numbered_parts",
+        "related_catalogue_ids": [
+          "pm-pmuni0009_02",
+          "pm-pmuni0010_01",
+          "pm-pmuni0010_02",
+          "pm-pmuni0010_03"
+        ],
+        "reason": "The files identify Tirumantiram verse ranges 1–548, 884–1154, 1704–2121, 2122–2648 and 2649–3047.",
+        "limitations": "These five files do not account for ranges 549–883 and 1155–1703; other files may cover them. Text comes from mirrored extraction and has not been compared to publisher HTML."
       }
     },
     {
@@ -75569,6 +75599,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "numbered_parts",
+        "related_catalogue_ids": [
+          "pm-pmuni0004",
+          "pm-pmuni0010_01",
+          "pm-pmuni0010_02",
+          "pm-pmuni0010_03"
+        ],
+        "reason": "The files identify Tirumantiram verse ranges 1–548, 884–1154, 1704–2121, 2122–2648 and 2649–3047.",
+        "limitations": "These five files do not account for ranges 549–883 and 1155–1703; other files may cover them. Text comes from mirrored extraction and has not been compared to publisher HTML."
       }
     },
     {
@@ -75596,6 +75638,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "numbered_parts",
+        "related_catalogue_ids": [
+          "pm-pmuni0004",
+          "pm-pmuni0009_02",
+          "pm-pmuni0010_02",
+          "pm-pmuni0010_03"
+        ],
+        "reason": "The files identify Tirumantiram verse ranges 1–548, 884–1154, 1704–2121, 2122–2648 and 2649–3047.",
+        "limitations": "These five files do not account for ranges 549–883 and 1155–1703; other files may cover them. Text comes from mirrored extraction and has not been compared to publisher HTML."
       }
     },
     {
@@ -75623,6 +75677,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "numbered_parts",
+        "related_catalogue_ids": [
+          "pm-pmuni0004",
+          "pm-pmuni0009_02",
+          "pm-pmuni0010_01",
+          "pm-pmuni0010_03"
+        ],
+        "reason": "The files identify Tirumantiram verse ranges 1–548, 884–1154, 1704–2121, 2122–2648 and 2649–3047.",
+        "limitations": "These five files do not account for ranges 549–883 and 1155–1703; other files may cover them. Text comes from mirrored extraction and has not been compared to publisher HTML."
       }
     },
     {
@@ -75650,6 +75716,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "numbered_parts",
+        "related_catalogue_ids": [
+          "pm-pmuni0004",
+          "pm-pmuni0009_02",
+          "pm-pmuni0010_01",
+          "pm-pmuni0010_02"
+        ],
+        "reason": "The files identify Tirumantiram verse ranges 1–548, 884–1154, 1704–2121, 2122–2648 and 2649–3047.",
+        "limitations": "These five files do not account for ranges 549–883 and 1155–1703; other files may cover them. Text comes from mirrored extraction and has not been compared to publisher HTML."
       }
     },
     {
@@ -75779,6 +75857,15 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "numbered_volumes",
+        "related_catalogue_ids": [
+          "ia-upanishadbrahmayogin1-2"
+        ],
+        "reason": "The supplied scan and OCR URLs identify Dasonapanishads with commentary volumes 1 and 2.",
+        "limitations": "Both are uncorrected OCR and page-image comparison is pending; volume labels do not establish complete or non-overlapping contents."
       }
     },
     {
@@ -75806,6 +75893,15 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "numbered_volumes",
+        "related_catalogue_ids": [
+          "ia-upanishadbrahmayogin1-1"
+        ],
+        "reason": "The supplied scan and OCR URLs identify Dasonapanishads with commentary volumes 1 and 2.",
+        "limitations": "Both are uncorrected OCR and page-image comparison is pending; volume labels do not establish complete or non-overlapping contents."
       }
     },
     {
