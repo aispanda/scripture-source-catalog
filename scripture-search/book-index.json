@@ -24510,6 +24510,17 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "working_decision_keep_both",
+        "relationship": "distinct_works_same_title",
+        "related_catalogue_ids": [
+          "muktabodha-m00041"
+        ],
+        "reason": "The Muktabodha header attributes M00041 to Abhinavagupta with Yogarāja commentary; the GRETIL header attributes the other text to Ādiśeṣa.",
+        "limitations": "This comparison does not resolve the other Abhinavagupta GRETIL candidate; source attributions are from local Markdown headers.",
+        "evidence_source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_AdizeSa-paramArthasAra.txt",
+        "model_context": "Jev, Muse and Qwen suggested distinct works, consistent with the source headers."
       }
     },
     {
@@ -54315,6 +54326,17 @@
         "generation": "1795794039951946",
         "sha256": "06895be45d43f48500a7b5f5b4c8707233b545eb65896cf9c809b708d903dc1e",
         "current_presence": "not_checked"
+      },
+      "relationship_review": {
+        "status": "working_decision_keep_both",
+        "relationship": "distinct_works_same_title",
+        "related_catalogue_ids": [
+          "gretil-5d0a7d61ead453da5e24"
+        ],
+        "reason": "The Muktabodha header attributes M00041 to Abhinavagupta with Yogarāja commentary; the GRETIL header attributes the other text to Ādiśeṣa.",
+        "limitations": "This comparison does not resolve the other Abhinavagupta GRETIL candidate; source attributions are from local Markdown headers.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00041",
+        "model_context": "Jev, Muse and Qwen suggested distinct works, consistent with the source headers."
       }
     },
     {
