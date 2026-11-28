@@ -49632,6 +49632,16 @@
         "generation": "1795791932892709",
         "sha256": "cafb47152061bcfff345096ec6d41587bed9b484f79bedc374b7e850955fe082",
         "current_presence": "not_checked"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00223"
+        ],
+        "reason": "I00002 identifies IFP manuscript 30480 and Vilocana commentary; M00223 identifies transcript T00055 and a secondary title.",
+        "limitations": "Commentary and chapter coverage require comparison before selecting an edition.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/I00002"
       }
     },
     {
@@ -54337,6 +54347,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00215"
+        ],
+        "reason": "M00044 identifies a 1947 printed edition; M00215 identifies a Berlin manuscript. Both name Lakṣmirāma.",
+        "limitations": "Different source witnesses may overlap; compare coverage and quality before choosing a primary.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00044"
       }
     },
     {
@@ -60158,6 +60178,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00044"
+        ],
+        "reason": "M00044 identifies a 1947 printed edition; M00215 identifies a Berlin manuscript. Both name Lakṣmirāma.",
+        "limitations": "Different source witnesses may overlap; compare coverage and quality before choosing a primary.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00215"
       }
     },
     {
@@ -60521,6 +60551,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-i00002"
+        ],
+        "reason": "I00002 identifies IFP manuscript 30480 and Vilocana commentary; M00223 identifies transcript T00055 and a secondary title.",
+        "limitations": "Commentary and chapter coverage require comparison before selecting an edition.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00223"
       }
     },
     {
@@ -61812,6 +61852,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00608"
+        ],
+        "reason": "M00253 identifies IFP/EFEO transcript T0029 from Kilvelūr; M00608 identifies transcript T000031 from Kunnakkudi.",
+        "limitations": "Distinct manuscript sources alone do not establish distinct works or non-overlap.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00253"
       }
     },
     {
@@ -62893,6 +62943,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00575"
+        ],
+        "reason": "M00277 lists Vidyākaṇṭha as author and NGMCP 6/1748; M00575 lists Vidyākaṇṭha as commentator and Jammu manuscript 5291.",
+        "limitations": "The catalogue roles and manuscript IDs do not establish whether either is a duplicate or commentary.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00277"
       }
     },
     {
@@ -70977,6 +71037,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00277"
+        ],
+        "reason": "M00277 lists Vidyākaṇṭha as author and NGMCP 6/1748; M00575 lists Vidyākaṇṭha as commentator and Jammu manuscript 5291.",
+        "limitations": "The catalogue roles and manuscript IDs do not establish whether either is a duplicate or commentary.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00575"
       }
     },
     {
@@ -71464,6 +71534,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00253"
+        ],
+        "reason": "M00253 identifies IFP/EFEO transcript T0029 from Kilvelūr; M00608 identifies transcript T000031 from Kunnakkudi.",
+        "limitations": "Distinct manuscript sources alone do not establish distinct works or non-overlap.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00608"
       }
     },
     {
