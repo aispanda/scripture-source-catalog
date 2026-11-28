@@ -70842,6 +70842,17 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "working_decision_keep_both",
+        "relationship": "distinct_sections_of_same_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00605"
+        ],
+        "reason": "M00604 identifies transcript T00342 and lists introductory, purification, and fire-ritual sections; M00605 identifies transcript T00343 and describes a śivapūjāvidhi section. Local five-word shingle comparison found no shared shingles.",
+        "limitations": "Distinct source sections appear complementary; common edition and full coverage have not been established.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00604",
+        "model_context": "Muse and Jev suggested alternate editions; Qwen suggested parts. Source descriptions support retaining both sections."
       }
     },
     {
@@ -70869,6 +70880,17 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "working_decision_keep_both",
+        "relationship": "distinct_sections_of_same_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00604"
+        ],
+        "reason": "M00604 identifies transcript T00342 and lists introductory, purification, and fire-ritual sections; M00605 identifies transcript T00343 and describes a śivapūjāvidhi section. Local five-word shingle comparison found no shared shingles.",
+        "limitations": "Distinct source sections appear complementary; common edition and full coverage have not been established.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00605",
+        "model_context": "Muse and Jev suggested alternate editions; Qwen suggested parts. Source descriptions support retaining both sections."
       }
     },
     {
