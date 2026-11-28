@@ -37,3 +37,5 @@ The source plan refers to external source URLs. The book index points to local M
 * A full-corpus index manifest, exact-passage navigation and representative retrieval tests. The local three-book experiment is not a deployed MVP.
 
 Large generated batches and binary indexes are kept outside Git; a future published artifact needs a durable location, checksums, tool versions and a reproducible manifest. Existing experimental batches have not been deleted. The 186 MiB reference inventory and 225 MiB alignment file exceed GitHub's ordinary per-file limit and are not included in this repository. Keep original Markdown unchanged; classifications are separate observations.
+
+Reusable edition-reconciliation lessons are listed in [edition-patterns.json](../scripture-search/evidence/edition-patterns.json). The patterns are documented examples; the classification pipeline does not yet apply them automatically.

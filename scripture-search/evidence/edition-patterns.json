@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "status": "documented_patterns_not_automatically_applied",
+  "purpose": "Record reusable source-backed reconciliation patterns; verify each new case against its own source.",
+  "patterns": [
+    {
+      "id": "volume_label_can_name_different_works",
+      "observation": "A volume-like title can refer to a distinct text rather than a part of the same work.",
+      "evidence_to_check": [
+        "Publisher description",
+        "Uniform title",
+        "Colophons and scope"
+      ],
+      "example_catalogue_ids": [
+        "muktabodha-m00537",
+        "muktabodha-m00538"
+      ],
+      "example_evidence": "Both source descriptions explicitly call the other a different text.",
+      "action": "Keep as separate works when source evidence supports that; do not merge based on number alone.",
+      "status": "documented_needs_automated_validation"
+    },
+    {
+      "id": "nonconsecutive_folios_different_editors",
+      "observation": "Different folio ranges can cover distinct portions while also using different scholarly editions.",
+      "evidence_to_check": [
+        "Folio ranges",
+        "Manuscript identity",
+        "Editors and publication sources",
+        "Text overlap"
+      ],
+      "example_catalogue_ids": [
+        "gretil-e03ed0a89d1880bbd709",
+        "gretil-16eae2327bfde538c0b0"
+      ],
+      "example_evidence": "Headers report folios 1–27 versus 202–205 and different editorial sources.",
+      "action": "Do not discard either as duplicate solely because of shared title; preserve distinct sources and gaps.",
+      "status": "documented_needs_automated_validation"
+    },
+    {
+      "id": "nonconsecutive_ids_can_be_volumes",
+      "observation": "Nonconsecutive catalogue IDs can be consecutive volumes of an edition.",
+      "evidence_to_check": [
+        "Explicit volume labels",
+        "Editor",
+        "Publisher",
+        "Text continuity"
+      ],
+      "example_catalogue_ids": [
+        "muktabodha-m00016",
+        "muktabodha-m00017",
+        "muktabodha-m00018",
+        "muktabodha-m00233"
+      ],
+      "example_evidence": "Source headers identify volumes 1–4 with matching editor and publisher.",
+      "action": "Do not infer duplication from ID sequence; retain all documented parts.",
+      "status": "documented_needs_automated_validation"
+    }
+  ]
+}
