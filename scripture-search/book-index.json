@@ -50480,6 +50480,17 @@
         "generation": "1795792037449336",
         "sha256": "05b7a69ddb94decab41208aefa592675924bed172827774fdce0008e22203437",
         "current_presence": "not_checked"
+      },
+      "relationship_review": {
+        "status": "working_decision_keep_both",
+        "relationship": "distinct_compilations_shared_title",
+        "related_catalogue_ids": [
+          "muktabodha-i00024"
+        ],
+        "reason": "Source headers describe different IFP manuscript bundles: 32446 has ablution substances and meditations; 20082 focuses on installation and nyāsa.",
+        "limitations": "Some thematic overlap is possible; matching titles do not establish duplicate editions.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/I00020",
+        "models": "Muse, Qwen and prior source review; Jev was uncertain and labeled alternate editions."
       }
     },
     {
@@ -50664,6 +50675,17 @@
         "generation": "1795792041377296",
         "sha256": "8a305aaad7ae14db22895f4993e49edb8a4b30ad5acb50f3f35bdbd27b6cc18a",
         "current_presence": "not_checked"
+      },
+      "relationship_review": {
+        "status": "working_decision_keep_both",
+        "relationship": "distinct_compilations_shared_title",
+        "related_catalogue_ids": [
+          "muktabodha-i00020"
+        ],
+        "reason": "Source headers describe different IFP manuscript bundles: 32446 has ablution substances and meditations; 20082 focuses on installation and nyāsa.",
+        "limitations": "Some thematic overlap is possible; matching titles do not establish duplicate editions.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/I00024",
+        "models": "Muse, Qwen and prior source review; Jev was uncertain and labeled alternate editions."
       }
     },
     {
