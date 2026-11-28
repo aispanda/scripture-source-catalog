@@ -11834,6 +11834,17 @@
         "url": "https://github.com/aispanda/scripture-source-catalog/blob/c5898ec7709af0153facacee44b2609933ee90fa/corpus/gretil/gretil-e03ed0a89d1880bbd709.md",
         "markdown_sha256": "38ba6f7a59e3b4941409049d67b2e3706d68e58e81e562bb59ea7ca38bd692ab",
         "status": "recorded_for_commit"
+      },
+      "relationship_review": {
+        "status": "working_decision_keep_both",
+        "relationship": "different_folio_ranges_and_editorial_sources",
+        "related_catalogue_ids": [
+          "gretil-16eae2327bfde538c0b0"
+        ],
+        "reason": "Source headers identify folios 1–27 and 202–205 from different scholarly editorial sources. These are not shown to be duplicate coverage.",
+        "limitations": "Full body overlap and corpus coverage of intervening folios are not established.",
+        "review_source": "https://gemini.google.com/app/2baa5613e260571d",
+        "reviewed_at": "2026-11-28T15:57:15.794178+00:00"
       }
     },
     {
@@ -11882,6 +11893,17 @@
         "url": "https://github.com/aispanda/scripture-source-catalog/blob/c5898ec7709af0153facacee44b2609933ee90fa/corpus/gretil/gretil-16eae2327bfde538c0b0.md",
         "markdown_sha256": "a210b3e161c52c9c06657c483abac9d50e4f0fce87765174e443748a94ae8d8d",
         "status": "recorded_for_commit"
+      },
+      "relationship_review": {
+        "status": "working_decision_keep_both",
+        "relationship": "different_folio_ranges_and_editorial_sources",
+        "related_catalogue_ids": [
+          "gretil-e03ed0a89d1880bbd709"
+        ],
+        "reason": "Source headers identify folios 1–27 and 202–205 from different scholarly editorial sources. These are not shown to be duplicate coverage.",
+        "limitations": "Full body overlap and corpus coverage of intervening folios are not established.",
+        "review_source": "https://gemini.google.com/app/2baa5613e260571d",
+        "reviewed_at": "2026-11-28T15:57:15.794178+00:00"
       }
     },
     {
