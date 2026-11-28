@@ -25659,6 +25659,17 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "working_decision_keep_both",
+        "relationship": "distinct_works_same_title",
+        "related_catalogue_ids": [
+          "muktabodha-m00023"
+        ],
+        "reason": "Muktabodha M00023 explicitly identifies Utpaladeva as author; the GRETIL source identifies Yāmuna. Their titles match but their author attributions differ.",
+        "limitations": "Source attributions checked in local Markdown headers; original source pages not rechecked live.",
+        "evidence_source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_yAmuna-Izvarasiddhi.txt",
+        "model_context": "Jev was uncertain on the excerpts; local Muse identified different authors, corroborated by the source headers."
       }
     },
     {
@@ -53463,6 +53474,17 @@
         "generation": "1795793976769279",
         "sha256": "3b8e91c5c642c7215c7ee4b6ca075cfa45cd04ff7868deda3f3c3f0e458cad2c",
         "current_presence": "not_checked"
+      },
+      "relationship_review": {
+        "status": "working_decision_keep_both",
+        "relationship": "distinct_works_same_title",
+        "related_catalogue_ids": [
+          "gretil-cdbfe4effeb026d21a13"
+        ],
+        "reason": "Muktabodha M00023 explicitly identifies Utpaladeva as author; the GRETIL source identifies Yāmuna. Their titles match but their author attributions differ.",
+        "limitations": "Source attributions checked in local Markdown headers; original source pages not rechecked live.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00023",
+        "model_context": "Jev was uncertain on the excerpts; local Muse identified different authors, corroborated by the source headers."
       }
     },
     {
