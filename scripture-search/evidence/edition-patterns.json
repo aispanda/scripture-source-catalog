@@ -54,6 +54,23 @@
       "example_evidence": "Source headers identify volumes 1–4 with matching editor and publisher.",
       "action": "Do not infer duplication from ID sequence; retain all documented parts.",
       "status": "documented_needs_automated_validation"
+    },
+    {
+      "id": "shared_title_can_hide_different_source_scope",
+      "observation": "Sources with the same title can describe different works or a compilation of fragments.",
+      "evidence_to_check": [
+        "Source descriptions",
+        "Contents and chapter ranges",
+        "Manuscript identifiers",
+        "Text overlap"
+      ],
+      "example_catalogue_ids": [
+        "muktabodha-m00285",
+        "muktabodha-m00294"
+      ],
+      "example_evidence": "One source describes a compilation of three fragments; the other describes an incomplete manuscript with its own chapter range.",
+      "action": "Compare actual contents before treating a shared title as a duplicate.",
+      "status": "documented_needs_automated_validation"
     }
   ]
 }

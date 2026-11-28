@@ -54577,6 +54577,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked",
+        "relationship": "numbered_volumes",
+        "related_catalogue_ids": [
+          "muktabodha-m00118"
+        ],
+        "reason": "The source headers identify Kriyāsāra volumes 2 and 1, with matching author, editor, publisher and year; their Sanskrit Series numbers are 99 and 95.",
+        "limitations": "A third candidate E00007 also needs comparison; this observation does not establish full coverage or resolve it.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00050"
       }
     },
     {
@@ -57625,6 +57635,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked",
+        "relationship": "numbered_volumes",
+        "related_catalogue_ids": [
+          "muktabodha-m00050"
+        ],
+        "reason": "The source headers identify Kriyāsāra volumes 2 and 1, with matching author, editor, publisher and year; their Sanskrit Series numbers are 99 and 95.",
+        "limitations": "A third candidate E00007 also needs comparison; this observation does not establish full coverage or resolve it.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00118"
       }
     },
     {
@@ -63219,6 +63239,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked",
+        "relationship": "different_source_scope_under_shared_title",
+        "related_catalogue_ids": [
+          "muktabodha-m00294"
+        ],
+        "reason": "M00285 describes fragments of three Kaula tracts, while M00294 describes an incomplete Kulasāra manuscript with its own chapter range.",
+        "limitations": "The descriptions do not establish exact textual overlap; retain existing holds until this is checked.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00285"
       }
     },
     {
@@ -63630,6 +63660,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked",
+        "relationship": "different_source_scope_under_shared_title",
+        "related_catalogue_ids": [
+          "muktabodha-m00285"
+        ],
+        "reason": "M00285 describes fragments of three Kaula tracts, while M00294 describes an incomplete Kulasāra manuscript with its own chapter range.",
+        "limitations": "The descriptions do not establish exact textual overlap; retain existing holds until this is checked.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00294"
       }
     },
     {
