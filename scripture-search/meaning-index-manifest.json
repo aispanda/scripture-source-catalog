@@ -1,0 +1,15 @@
+{
+  "main_groups_indexed": 349396,
+  "original_oversized_groups": 330,
+  "oversized_pieces_indexed": 5868,
+  "expected_points": 355264,
+  "observed_points": 355264,
+  "collection_status": "green",
+  "vector_dimensions": 2048,
+  "model": "hf.co/MongoDB/voyage-4-nano-GGUF:Q8_0",
+  "source_groups_sha256": "3584c1f79c3708b5e8b021184a3dd2b26f1cb6fb9fef20aecae5470c70927a03",
+  "oversized_parts_sha256": "17b72638bc5d4f53c0441a26f6dd7979c721967840de873d1ab89ed7b3b931e8",
+  "group_file_bytes": 655792602,
+  "code_revision": "0a73f35",
+  "status": "experimental_local_only"
+}
