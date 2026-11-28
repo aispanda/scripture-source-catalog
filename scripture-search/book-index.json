@@ -52426,6 +52426,17 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00002b"
+        ],
+        "source_uniform_title": "Uniform title: ahirbudhnya saṃhita Volume 1",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00002a"
       }
     },
     {
@@ -52453,6 +52464,17 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00002a"
+        ],
+        "source_uniform_title": "Uniform title: ahirbudhnya saṃhita Volume 2",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00002b"
       }
     },
     {
@@ -53075,6 +53097,19 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00017",
+          "muktabodha-m00018",
+          "muktabodha-m00233"
+        ],
+        "source_uniform_title": "Uniform title: īśānaśivagurudevapaddhati Volume 1",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00016"
       }
     },
     {
@@ -53102,6 +53137,19 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00016",
+          "muktabodha-m00018",
+          "muktabodha-m00233"
+        ],
+        "source_uniform_title": "Uniform title: īśānaśivagurudevapaddhati Volume 2",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00017"
       }
     },
     {
@@ -53129,6 +53177,19 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00016",
+          "muktabodha-m00017",
+          "muktabodha-m00233"
+        ],
+        "source_uniform_title": "Uniform title: īśānaśivagurudevapaddhati Volume 3",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00018"
       }
     },
     {
@@ -53204,6 +53265,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00021",
+          "muktabodha-m00022"
+        ],
+        "source_uniform_title": "Uniform title: īśvarapratyabhijñāvivṛtivimarśinī Volume 1",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00020"
       }
     },
     {
@@ -53231,6 +53304,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00020",
+          "muktabodha-m00022"
+        ],
+        "source_uniform_title": "Uniform title: īśvarapratyabhijñāvivṛtivimarśinī Volume 2",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00021"
       }
     },
     {
@@ -53258,6 +53343,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00020",
+          "muktabodha-m00021"
+        ],
+        "source_uniform_title": "Uniform title: īśvarapratyabhijñāvivṛtivimarśinī Volume 3",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00022"
       }
     },
     {
@@ -54267,6 +54364,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00046",
+          "muktabodha-m00047"
+        ],
+        "source_uniform_title": "Uniform title: puraścaryārṇava volume 1",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00045"
       }
     },
     {
@@ -54294,6 +54403,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00045",
+          "muktabodha-m00047"
+        ],
+        "source_uniform_title": "Uniform title: puraścaryārṇava volume 2",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00046"
       }
     },
     {
@@ -54321,6 +54442,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00045",
+          "muktabodha-m00046"
+        ],
+        "source_uniform_title": "Uniform title: puraścaryārṇava volume 3",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00047"
       }
     },
     {
@@ -56039,6 +56172,18 @@
         "url": "https://github.com/aispanda/scripture-source-catalog/blob/c5898ec7709af0153facacee44b2609933ee90fa/corpus/muktabodha/M00085.md",
         "markdown_sha256": "53d40bd56292b97879f941a12c90c82d787cab38937aa5d89eab6de0cd6f915d",
         "status": "recorded_for_commit"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00086",
+          "muktabodha-m00087"
+        ],
+        "source_uniform_title": "Uniform title: tattvacintāmaṇi chapters 01 thru 05",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00085"
       }
     },
     {
@@ -56087,6 +56232,18 @@
         "url": "https://github.com/aispanda/scripture-source-catalog/blob/c5898ec7709af0153facacee44b2609933ee90fa/corpus/muktabodha/M00086.md",
         "markdown_sha256": "0da3f094f7ca47e8e3af260a3c18d73c58e5d4be39f77bfdd619e09bc0945c76",
         "status": "recorded_for_commit"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00085",
+          "muktabodha-m00087"
+        ],
+        "source_uniform_title": "Uniform title: tattvacintāmaṇi chapters 06 thru 10",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00086"
       }
     },
     {
@@ -56135,6 +56292,18 @@
         "url": "https://github.com/aispanda/scripture-source-catalog/blob/c5898ec7709af0153facacee44b2609933ee90fa/corpus/muktabodha/M00087.md",
         "markdown_sha256": "d0b55f699516d61b7561644192fe91f4cf492724388c9de742ce6454b7f630b1",
         "status": "recorded_for_commit"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00085",
+          "muktabodha-m00086"
+        ],
+        "source_uniform_title": "Uniform title: tattvacintāmaṇi chapters 11 thru 15",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00087"
       }
     },
     {
@@ -56367,6 +56536,17 @@
         "url": "https://github.com/aispanda/scripture-source-catalog/blob/c5898ec7709af0153facacee44b2609933ee90fa/corpus/muktabodha/M00092.md",
         "markdown_sha256": "9624a0543a99f78e1343e5633752cbfb036f39566458cb03c182fc5cf552dd49",
         "status": "recorded_for_commit"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00093"
+        ],
+        "source_uniform_title": "Uniform title: tantrāloka chapters 1 thru 14",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00092"
       }
     },
     {
@@ -56415,6 +56595,17 @@
         "url": "https://github.com/aispanda/scripture-source-catalog/blob/c5898ec7709af0153facacee44b2609933ee90fa/corpus/muktabodha/M00093.md",
         "markdown_sha256": "82fe756390bcd7618332a56511493bd4b61f5f81934bb2e83f699f1f63142c39",
         "status": "recorded_for_commit"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00092"
+        ],
+        "source_uniform_title": "Uniform title: tantrāloka chapters 15 thru 38",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00093"
       }
     },
     {
@@ -60710,6 +60901,19 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00016",
+          "muktabodha-m00017",
+          "muktabodha-m00018"
+        ],
+        "source_uniform_title": "Uniform title: īśānaśivagurudevapaddhati Volume 4",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00233"
       }
     },
     {
@@ -65192,6 +65396,21 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00336",
+          "muktabodha-m00337",
+          "muktabodha-m00338",
+          "muktabodha-m00339",
+          "muktabodha-m00345"
+        ],
+        "source_uniform_title": "Uniform title: yogavāsiṣṭha part 1 with commentary tātparyaprakāśa",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00335"
       }
     },
     {
@@ -65219,6 +65438,21 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00335",
+          "muktabodha-m00337",
+          "muktabodha-m00338",
+          "muktabodha-m00339",
+          "muktabodha-m00345"
+        ],
+        "source_uniform_title": "Uniform title: yogavāsiṣṭha part 2 with commentary tātparyaprakāśa",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00336"
       }
     },
     {
@@ -65246,6 +65480,21 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00335",
+          "muktabodha-m00336",
+          "muktabodha-m00338",
+          "muktabodha-m00339",
+          "muktabodha-m00345"
+        ],
+        "source_uniform_title": "Uniform title: yogavāsiṣṭha part 3 with commentary tātparyaprakāśa",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00337"
       }
     },
     {
@@ -65273,6 +65522,21 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00335",
+          "muktabodha-m00336",
+          "muktabodha-m00337",
+          "muktabodha-m00339",
+          "muktabodha-m00345"
+        ],
+        "source_uniform_title": "Uniform title: yogavāsiṣṭha part 4 with commentary tātparyaprakāśa",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00338"
       }
     },
     {
@@ -65300,6 +65564,21 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00335",
+          "muktabodha-m00336",
+          "muktabodha-m00337",
+          "muktabodha-m00338",
+          "muktabodha-m00345"
+        ],
+        "source_uniform_title": "Uniform title: yogavāsiṣṭha part 5 with commentary tātparyaprakāśa",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00339"
       }
     },
     {
@@ -65423,6 +65702,17 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00343"
+        ],
+        "source_uniform_title": "Uniform title: sādhanamālā Vol. 1",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00342"
       }
     },
     {
@@ -65450,6 +65740,17 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00342"
+        ],
+        "source_uniform_title": "Uniform title: sādhanamālā Vol. 2",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00343"
       }
     },
     {
@@ -65525,6 +65826,21 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00335",
+          "muktabodha-m00336",
+          "muktabodha-m00337",
+          "muktabodha-m00338",
+          "muktabodha-m00339"
+        ],
+        "source_uniform_title": "Uniform title: yogavāsiṣṭha part 6 with commentary tātparyaprakāśa",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00345"
       }
     },
     {
@@ -66072,6 +66388,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00361",
+          "muktabodha-m00362"
+        ],
+        "source_uniform_title": "Uniform title: nāṭyaśāstram Vol. 1",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00359"
       }
     },
     {
@@ -66147,6 +66475,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00359",
+          "muktabodha-m00362"
+        ],
+        "source_uniform_title": "Uniform title: nāṭyaśāstram Vol. 2",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00361"
       }
     },
     {
@@ -66174,6 +66514,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00359",
+          "muktabodha-m00361"
+        ],
+        "source_uniform_title": "Uniform title: nāṭyaśāstram Vol. 3",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00362"
       }
     },
     {
@@ -66201,6 +66553,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00364",
+          "muktabodha-m00365"
+        ],
+        "source_uniform_title": "Uniform title: āryamañjuśrīmūlakalpam Part 1",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00363"
       }
     },
     {
@@ -66228,6 +66592,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00363",
+          "muktabodha-m00365"
+        ],
+        "source_uniform_title": "Uniform title: āryamañjuśrīmūlakalpam Part 2",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00364"
       }
     },
     {
@@ -66255,6 +66631,18 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00363",
+          "muktabodha-m00364"
+        ],
+        "source_uniform_title": "Uniform title: āryamañjuśrīmūlakalpam Part 3",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00365"
       }
     },
     {
@@ -74383,6 +74771,17 @@
         "url": "https://github.com/aispanda/scripture-source-catalog/blob/c5898ec7709af0153facacee44b2609933ee90fa/corpus/muktabodha/M00680.md",
         "markdown_sha256": "bd14d9945456a605a726776cf5393981e74d15d1e866c44a46c0cf378eaff0df",
         "status": "recorded_for_commit"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00681"
+        ],
+        "source_uniform_title": "Uniform title: Jayadrathayāmala Ṣaṭka 3",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00680"
       }
     },
     {
@@ -74431,6 +74830,17 @@
         "url": "https://github.com/aispanda/scripture-source-catalog/blob/c5898ec7709af0153facacee44b2609933ee90fa/corpus/muktabodha/M00681.md",
         "markdown_sha256": "d71c2199876cb2a4e4f41d56c441294adee597b97982ad287c7262a889c3bcb6",
         "status": "recorded_for_commit"
+      },
+      "relationship_review": {
+        "status": "source_headers_describe_parts",
+        "relationship": "different_numbered_sections_of_named_work",
+        "related_catalogue_ids": [
+          "muktabodha-m00680"
+        ],
+        "source_uniform_title": "Uniform title: Jayadrathayāmala Ṣaṭka 4",
+        "reason": "Source header describes a numbered volume, part, section, or chapter range; Muse, Qwen and Jev identified the group as parts.",
+        "limitations": "Common edition and complete coverage are not established by the numbered title alone; parts remain separate files.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00681"
       }
     },
     {
