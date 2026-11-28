@@ -53520,8 +53520,9 @@
           "muktabodha-m00282"
         ],
         "reason": "Both describe the same work and commentary. M00025 identifies the 1918 Kashmir Series publication; M00282 identifies a 2005 typesetting and a photographic facsimile of that series.",
-        "limitations": "Compare actual text, coverage and quality before deciding whether one supersedes the other.",
-        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00025"
+        "limitations": "The difference in lengths and opening text makes simple duplicate removal unjustified; compare work and commentary coverage.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00025",
+        "content_comparison": "M00025 has about 41,450 body characters and begins with the 1918 printed title page; M00282 has about 126,946 and opens with a different introductory sequence."
       }
     },
     {
@@ -63274,8 +63275,9 @@
           "muktabodha-m00025"
         ],
         "reason": "Both describe the same work and commentary. M00025 identifies the 1918 Kashmir Series publication; M00282 identifies a 2005 typesetting and a photographic facsimile of that series.",
-        "limitations": "Compare actual text, coverage and quality before deciding whether one supersedes the other.",
-        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00282"
+        "limitations": "The difference in lengths and opening text makes simple duplicate removal unjustified; compare work and commentary coverage.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00282",
+        "content_comparison": "M00025 has about 41,450 body characters and begins with the 1918 printed title page; M00282 has about 126,946 and opens with a different introductory sequence."
       }
     },
     {
@@ -67899,8 +67901,9 @@
           "muktabodha-m00658"
         ],
         "reason": "Both identify KSTS volume 34 and Utpaladeva; M00502 lists Haribhaṭṭa commentary while M00658 describes a 2024 diplomatic transcription.",
-        "limitations": "The metadata alone does not establish equal commentary or complete overlap.",
-        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00502"
+        "limitations": "Spacing and transcription differences affect overlap; verify full coverage and commentary before selecting one.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00502",
+        "content_comparison": "Both bodies begin the work with the same first verse and commentary; M00658 additionally begins with the printed title page. Five-word shingle overlap is approximately 12.22% and 13.37%."
       }
     },
     {
@@ -69211,8 +69214,9 @@
           "muktabodha-m00668"
         ],
         "reason": "The records assign different authors and source details; M00668 also links a PDF named for Mansa Ram.",
-        "limitations": "Author attribution and content must be compared; the shared title does not settle identity.",
-        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00533"
+        "limitations": "Different formatting and word segmentation can reduce matching; different openings alone do not prove no overlap.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00533",
+        "content_comparison": "M00533 opens with a Manasarama-attributed text and commentary; M00668 opens with a Mahāmaheśvarācārya attribution and a different opening. Their five-word shingle comparison found no matches."
       }
     },
     {
@@ -74063,8 +74067,9 @@
           "muktabodha-m00502"
         ],
         "reason": "Both identify KSTS volume 34 and Utpaladeva; M00502 lists Haribhaṭṭa commentary while M00658 describes a 2024 diplomatic transcription.",
-        "limitations": "The metadata alone does not establish equal commentary or complete overlap.",
-        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00658"
+        "limitations": "Spacing and transcription differences affect overlap; verify full coverage and commentary before selecting one.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00658",
+        "content_comparison": "Both bodies begin the work with the same first verse and commentary; M00658 additionally begins with the printed title page. Five-word shingle overlap is approximately 12.22% and 13.37%."
       }
     },
     {
@@ -74516,8 +74521,9 @@
           "muktabodha-m00533"
         ],
         "reason": "The records assign different authors and source details; M00668 also links a PDF named for Mansa Ram.",
-        "limitations": "Author attribution and content must be compared; the shared title does not settle identity.",
-        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00668"
+        "limitations": "Different formatting and word segmentation can reduce matching; different openings alone do not prove no overlap.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00668",
+        "content_comparison": "M00533 opens with a Manasarama-attributed text and commentary; M00668 opens with a Mahāmaheśvarācārya attribution and a different opening. Their five-word shingle comparison found no matches."
       }
     },
     {
