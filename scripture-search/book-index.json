@@ -68722,6 +68722,17 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "working_decision_keep_both",
+        "relationship": "distinct_works_with_shared_title",
+        "related_catalogue_ids": [
+          "muktabodha-m00538"
+        ],
+        "reason": "Both source descriptions explicitly identify the other as a different text, despite catalogue headings using volume labels.",
+        "limitations": "Detailed textual overlap not fully assessed; shared subject matter is noted in the source.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00537",
+        "models": "Muse Glimmer and Qwen 3.8 agreed; source headers independently checked."
       }
     },
     {
@@ -68749,6 +68760,17 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "working_decision_keep_both",
+        "relationship": "distinct_works_with_shared_title",
+        "related_catalogue_ids": [
+          "muktabodha-m00537"
+        ],
+        "reason": "Both source descriptions explicitly identify the other as a different text, despite catalogue headings using volume labels.",
+        "limitations": "Detailed textual overlap not fully assessed; shared subject matter is noted in the source.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00538",
+        "models": "Muse Glimmer and Qwen 3.8 agreed; source headers independently checked."
       }
     },
     {
