@@ -50258,6 +50258,16 @@
         "generation": "1795792023855974",
         "sha256": "2af610b11203957235cdbf1a2f8e763c1cd865ad4244da203ff2cd11bfbe5ca8",
         "current_presence": "not_checked"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00250"
+        ],
+        "reason": "I00015 identifies IFP manuscript 39691 as an incomplete bundle; M00250 identifies IFP/EFEO transcript T0024.",
+        "limitations": "Determine section coverage and overlaps before selecting or excluding either.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/I00015"
       }
     },
     {
@@ -51395,6 +51405,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00063"
+        ],
+        "reason": "I00039 identifies manuscript bundle RE22716; M00063 identifies IFP transcript T0351.",
+        "limitations": "Compare manuscript contents and coverage to determine their relationship.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/I00039"
       }
     },
     {
@@ -52046,6 +52066,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00529"
+        ],
+        "reason": "I00053 identifies manuscript bundle RE30592 and commentary on six verses; M00529 identifies transcript T00469 and describes six verses.",
+        "limitations": "The descriptions do not establish whether text and commentary are the same.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/I00053"
       }
     },
     {
@@ -52361,6 +52391,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00543"
+        ],
+        "reason": "I00061 describes a section of Kriyākramadyotikā from manuscript RE32578; M00543 identifies NGMCP manuscript pra. 736 as a ritual manual.",
+        "limitations": "A common title does not establish that these are the same manual.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/I00061"
       }
     },
     {
@@ -53472,6 +53512,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "related_edition_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00282"
+        ],
+        "reason": "Both describe the same work and commentary. M00025 identifies the 1918 Kashmir Series publication; M00282 identifies a 2005 typesetting and a photographic facsimile of that series.",
+        "limitations": "Compare actual text, coverage and quality before deciding whether one supersedes the other.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00025"
       }
     },
     {
@@ -55146,6 +55196,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-i00039"
+        ],
+        "reason": "I00039 identifies manuscript bundle RE22716; M00063 identifies IFP transcript T0351.",
+        "limitations": "Compare manuscript contents and coverage to determine their relationship.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00063"
       }
     },
     {
@@ -61721,6 +61781,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-i00015"
+        ],
+        "reason": "I00015 identifies IFP manuscript 39691 as an incomplete bundle; M00250 identifies IFP/EFEO transcript T0024.",
+        "limitations": "Determine section coverage and overlaps before selecting or excluding either.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00250"
       }
     },
     {
@@ -62321,6 +62391,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00273"
+        ],
+        "reason": "M00263 identifies manuscript BHU C4243; M00273 identifies IFP/EFEO transcript T0012.",
+        "limitations": "The source descriptions do not establish whether the contents are duplicates or complementary.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00263"
       }
     },
     {
@@ -62772,6 +62852,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00263"
+        ],
+        "reason": "M00263 identifies manuscript BHU C4243; M00273 identifies IFP/EFEO transcript T0012.",
+        "limitations": "The source descriptions do not establish whether the contents are duplicates or complementary.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00273"
       }
     },
     {
@@ -63176,6 +63266,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "related_edition_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00025"
+        ],
+        "reason": "Both describe the same work and commentary. M00025 identifies the 1918 Kashmir Series publication; M00282 identifies a 2005 typesetting and a photographic facsimile of that series.",
+        "limitations": "Compare actual text, coverage and quality before deciding whether one supersedes the other.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00282"
       }
     },
     {
@@ -67791,6 +67891,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "related_edition_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00658"
+        ],
+        "reason": "Both identify KSTS volume 34 and Utpaladeva; M00502 lists Haribhaṭṭa commentary while M00658 describes a 2024 diplomatic transcription.",
+        "limitations": "The metadata alone does not establish equal commentary or complete overlap.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00502"
       }
     },
     {
@@ -68912,6 +69022,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-i00053"
+        ],
+        "reason": "I00053 identifies manuscript bundle RE30592 and commentary on six verses; M00529 identifies transcript T00469 and describes six verses.",
+        "limitations": "The descriptions do not establish whether text and commentary are the same.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00529"
       }
     },
     {
@@ -69083,6 +69203,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00668"
+        ],
+        "reason": "The records assign different authors and source details; M00668 also links a PDF named for Mansa Ram.",
+        "limitations": "Author attribution and content must be compared; the shared title does not settle identity.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00533"
       }
     },
     {
@@ -69522,6 +69652,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-i00061"
+        ],
+        "reason": "I00061 describes a section of Kriyākramadyotikā from manuscript RE32578; M00543 identifies NGMCP manuscript pra. 736 as a ritual manual.",
+        "limitations": "A common title does not establish that these are the same manual.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00543"
       }
     },
     {
@@ -73915,6 +74055,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "related_edition_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00502"
+        ],
+        "reason": "Both identify KSTS volume 34 and Utpaladeva; M00502 lists Haribhaṭṭa commentary while M00658 describes a 2024 diplomatic transcription.",
+        "limitations": "The metadata alone does not establish equal commentary or complete overlap.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00658"
       }
     },
     {
@@ -74358,6 +74508,16 @@
         "lexical_index": "unknown",
         "semantic_index": "unknown",
         "cloud_upload_verified": "unknown"
+      },
+      "relationship_review": {
+        "status": "source_description_checked_further_comparison_needed",
+        "relationship": "different_source_witnesses",
+        "related_catalogue_ids": [
+          "muktabodha-m00533"
+        ],
+        "reason": "The records assign different authors and source details; M00668 also links a PDF named for Mansa Ram.",
+        "limitations": "Author attribution and content must be compared; the shared title does not settle identity.",
+        "evidence_source": "https://muktabodha-digital-library.org/texts/IAST/M00668"
       }
     },
     {
