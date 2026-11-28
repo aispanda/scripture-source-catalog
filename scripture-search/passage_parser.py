@@ -60,7 +60,10 @@ def parse_muktabodha(raw, edition_id, title, source_url):
     catalog = re.search(rb'(?im)^Catalog number[ \t]*:[ \t]*([A-Z][0-9]+[a-z]?)\s*$', header)
     if b'MUKTABODHA INDOLOGICAL RESEARCH INSTITUTE' not in header or not catalog:
         raise ValueError('Unrecognized publisher header')
-    if edition_id.rsplit('-', 1)[-1].lower() != catalog.group(1).decode('ascii').lower():
+    def normalized_id(value):
+        match = re.fullmatch(r'([a-z]+)0*(\d+)([a-z]?)', value.lower())
+        return (match.group(1), int(match.group(2)), match.group(3)) if match else None
+    if normalized_id(edition_id.rsplit('-', 1)[-1]) != normalized_id(catalog.group(1).decode('ascii')):
         raise ValueError('Publisher and requested catalogue IDs differ')
     rows = [row for row in parse(raw, edition_id, title, source_url) if row['byte_start'] >= end]
     if not rows:
